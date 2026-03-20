@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0"
+    />
+    <meta name="theme-color" content="#0f0f0f" />
+    <title>Claude Anywhere</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">✦</div>
+      <h1>Claude Anywhere</h1>
+      <span class="badge" id="worker-badge">Worker 未知</span>
+      <a href="/auth/logout"><button class="logout-btn">退出</button></a>
+    </header>
+
+    <main>
+      <div id="result-wrap">
+        <div class="result-header">
+          <div class="result-dot" id="result-dot"></div>
+          <span id="result-label">结果</span>
+          <span
+            style="margin-left: auto; font-size: 11px"
+            id="result-time"
+          ></span>
+        </div>
+        <pre id="result"></pre>
+      </div>
+
+      <div class="history-section" id="history-section" style="display: none">
+        <div class="history-header">
+          <span>历史记录</span>
+          <button class="history-clear" id="history-clear-btn">清空</button>
+        </div>
+        <div id="history-list"></div>
+      </div>
+    </main>
+
+    <div class="input-footer-wrap">
+      <div class="input-footer">
+        <div id="status">
+          <div class="spinner" id="spinner"></div>
+          <span id="status-text"></span>
+        </div>
+        <div class="dropdowns">
+          <select class="dropdown" id="project-select">
+            <option value="">选择项目</option>
+          </select>
+          <select class="dropdown" id="cmd-select" disabled>
+            <option value="">选择快捷指令</option>
+          </select>
+        </div>
+        <div class="input-area">
+          <textarea
+            id="cmd"
+            placeholder="输入指令，或点击麦克风语音输入…"
+            autocomplete="off"
+            autocorrect="off"
+            spellcheck="false"
+          ></textarea>
+          <div class="input-toolbar">
+            <div
+              style="display: flex; flex-direction: column; align-items: center"
+            >
+              <button
+                id="mic-btn"
+                title="长按语音输入"
+                aria-label="长按语音输入"
+              >
+                🎤
+              </button>
+              <span class="mic-hint" id="mic-hint" style="display: none"
+                >长按说话</span
+              >
+            </div>
+            <span class="hint">Ctrl+Enter 发送</span>
+            <button id="send-btn">发送</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

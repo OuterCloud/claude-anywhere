@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.log
+coverage/
+.pids/
+.logs/
+.vscode/
+workspace.local.md
+projects.local.json

@@ -1,0 +1,25 @@
+{
+  "projects": [
+    {
+      "id": "my-project",
+      "name": "my-project",
+      "path": "~/projects/my-project",
+      "label": "示例项目"
+    }
+  ],
+  "commands": [
+    { "value": "status", "label": "🖥️ 查看当前状态", "text": "查看当前状态" },
+    {
+      "value": "branch",
+      "label": "🌿 切到最新分支",
+      "text": "切换到最新的开发分支并拉取最新代码"
+    },
+    { "value": "bugfix", "label": "🐛 修复 bug", "text": "帮我修复当前的 bug" },
+    {
+      "value": "commits",
+      "label": "📋 查看提交",
+      "text": "查看最近的 git 提交记录"
+    },
+    { "value": "review", "label": "🔍 代码审查", "text": "帮我做一次代码审查" }
+  ]
+}
