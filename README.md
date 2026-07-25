@@ -33,7 +33,7 @@ The **Server** hosts a Web UI and API, pushing tasks into a Redis queue. The **W
 
 ## Prerequisites
 
-- Node.js >= 18
+- Node.js >= 20
 - Redis instance
 - [Claude Code CLI](https://docs.anthropic.com/en/docs/claude-code) installed and authenticated (Worker only)
 

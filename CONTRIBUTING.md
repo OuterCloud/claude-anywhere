@@ -5,7 +5,7 @@ project, the coding standards we follow, and the checks your changes must pass.
 
 ## Development setup
 
-Requirements: Node.js >= 18 and (for the Web UI / Worker gateway) a Redis instance.
+Requirements: Node.js >= 20 and (for the Web UI / Worker gateway) a Redis instance.
 
 ```bash
 git clone https://github.com/OuterCloud/claude-anywhere.git
