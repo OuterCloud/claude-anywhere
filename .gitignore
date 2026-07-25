@@ -8,3 +8,15 @@ coverage/
 .vscode/
 workspace.local.md
 projects.local.json
+
+# Memory system
+data/
+knowledge/*.md
+!knowledge/.gitkeep
+
+# Context directory — loaded by agent at runtime, kept local.
+# May contain company-internal repo maps / paths; do not commit.
+context/
+
+# Internal planning/design docs — kept local (may reference internal infra).
+docs/
